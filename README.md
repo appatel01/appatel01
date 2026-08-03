@@ -1,6 +1,6 @@
 # Anushka Patel
 
-### Java Developer | MERN Stack Developer | AI & ML Student
+### Java Developer | AI & ML Student
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/anushka-patel-a2a245324/)   [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=flat-square&logo=github)](https://github.com/appatel01)
 
