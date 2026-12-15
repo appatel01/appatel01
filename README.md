@@ -17,26 +17,37 @@
 
 ---
 
-## `$ whoami`
+## `$ neofetch`
 
-```python
-class AnushkaPatel:
-    def __init__(self):
-        self.role = "B.Tech Computer Science (AIML)"
-        self.university = "Ramdeobaba University"
-        self.location = "Nagpur, India"
+<div align="center">
 
-        self.interests = [
-            "Artificial Intelligence & Machine Learning",
-            "Backend and Full-Stack Development",
-            "Data Engineering and Analytics",
-            "Building practical software"
-        ]
+```text
+                  .--.
+                 |o_o |
+                 |:_/ |
+                //   \ \
+               (|     | )
+              /'\_   _/`\
+              \___)=(___/
 
-        self.motto = "Always learning. Always building."
+```
 
-    def current_goal(self):
-        return "Turn ideas into useful, reliable applications."
+</div>
+
+```text
+              anushka@developer
+              ------------------
+              OS ............ B.Tech AIML
+              Host .......... Ramdeobaba University
+              Kernel ........ AI & ML Student
+              Uptime ........ Always learning
+              Shell ......... Python · Java · JavaScript
+              Languages ..... Python · Java · C
+              Stack ......... React · Streamlit · SQL
+              Database ...... PostgreSQL · MongoDB
+              Cloud ......... Google Cloud · BigQuery
+              Resolution .... Building real-world projects
+              Status ........ Open to opportunities
 ```
 
 > I enjoy building practical applications, working with data, and exploring how software systems solve real-world problems.
@@ -84,7 +95,7 @@ class AnushkaPatel:
 |---|---|---|
 | [TaxiFlow](https://github.com/appatel01/taxiflow-gcp-data-pipeline) | End-to-end taxi data processing and analytics pipeline | Python, Mage, Parquet, BigQuery, Streamlit |
 | TruthGuard AI | Fake-news classification using ML and NLP | Python, Scikit-learn, NLP, Streamlit |
-| ExamGuard | Online examination proctoring system | React, TypeScript, Go, PostgreSQL, Redis |
+| ExamGuard | AI-powered online examination proctoring system | React, TypeScript, Go, PostgreSQL, Redis |
 | Bank Customer Churn | Customer churn prediction and retention analytics | Python, ML, Streamlit |
 | FrameInGoa | Photography workflow web application | React, Tailwind, Vite |
 
@@ -141,15 +152,10 @@ Database Management    ██████████░░░
 
 ## 🐍 Contribution Snake
 
-
-<h2 align="center">🐍 Contribution Snake</h2>
-
 <div align="center">
-  <img
-    src="https://raw.githubusercontent.com/appatel01/appatel01/output/github-contribution-grid-snake-dark.svg"
-    alt="GitHub Contribution Snake"
-    width="100%"
-  />
+
+<img src="https://raw.githubusercontent.com/appatel01/appatel01/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
+
 </div>
 
 ---
