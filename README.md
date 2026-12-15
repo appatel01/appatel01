@@ -1,7 +1,9 @@
 
 <div align="center">
 
-# `whoami := Anushka Patel`
+<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=1000&color=22D3EE&background=0D1117&center=true&vCenter=true&width=850&height=100&lines=whoami+%3A%3D+Anushka+Patel;AI+%26+ML+Enthusiast;Backend+%26+Data+Engineering;Always+Learning.+Always+Building." alt="Typing SVG" />
+
+</div>
 
 ### `$ I build things that solve real problems.`
 ### AI & ML • Backend Development • Data Engineering
